@@ -99,6 +99,7 @@ Column {
         ComboBox {
             id: selectUser
 
+            contentItem: Item {}
             width: parent.height
             height: parent.height
             anchors.left: parent.left
